@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IRSCC Login</title>
+    <link rel="icon" href="logo.jpeg">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f6;
+        }
+        .login-box {
+            width: 350px;
+            margin: 120px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.15);
+        }
+        h2 {
+            text-align: center;
+        }
+        table {
+            width: 100%;
+        }
+        td {
+            padding: 8px;
+        }
+        input {
+            width: 100%;
+            padding: 7px;
+        }
+        .login-btn {
+            display: block;
+            text-align: center;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .login-box:hover{
+            box-shadow: 50px 50px 10px rgba(0,0,0,0.15);
+        }
+        .login-btn:hover {
+            background-color:green;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="login-box">
+    <h2>IRSCC Login</h2>
+
+    <table>
+        <tr>
+            <td>Employee Name</td>
+            <td><input type="text" placeholder="Enter the Name"></td>
+        </tr>
+        <tr>
+            <td>Employee ID</td>
+            <td><input type="number" placeholder="Enter the ID"></td>
+        </tr>
+        <tr>
+            <td>Email ID</td>
+            <td><input type="email" placeholder="Enter the Email-ID"></td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <!-- Anchor tag for navigation -->
+                <a href="dashboard/dashboard.html" class="login-btn">Login</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>
